@@ -1,4 +1,4 @@
-const AUTH = "https://expressive-profile-auth.vercel.app/api";
+const AUTH = "https://adel-expressive-profile-proxy.vercel.app/api";
 const API = "https://api.github.com";
 
 // Auth

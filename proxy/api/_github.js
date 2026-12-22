@@ -1,5 +1,5 @@
-export const CLIENT_ID = "Ov23liY5DJwj4qqF4gPH";
-const ORIGINS = ["https://metawka.github.io", "http://localhost:5230"];
+export const CLIENT_ID = "Ov23ctEZj9OPXrEIOMPd";
+const ORIGINS = ["[https://adel-sihombing.github.io](https://adel-sihombing.github.io)", "http://localhost:5230"];
 
 export function cors(req, res) {
   const origin = req.headers.origin;

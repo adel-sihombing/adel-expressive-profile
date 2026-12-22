@@ -1,47 +1,58 @@
 # Adel Expressive Profile
 
-A GitHub Profile README generator built with **Material 3 Expressive**. Customize your profile header, about section, tech stack, projects, activity stats, social links, colors, and themes, then preview and download the generated README.
+A GitHub Profile README Generator built with **Material 3 Expressive**. Create and customize your GitHub profile README with personalized headers, about sections, tech stacks, projects, activity stats, social links, colors, and themes.
 
-This project is a modified version of [Expressive Profile](https://github.com/metawka/expressive-profile) by **metawka**. The original copyright notice and MIT License are retained.
+This project is a **rebuild and customized version** of [Expressive Profile](https://github.com/metawka/expressive-profile), originally created by [metawka](https://github.com/metawka). It builds upon the original concept and implementation with its own customization and modifications. The original copyright notice and MIT License are retained.
 
 ## Features
 
-- Load a GitHub profile by username.
-- Customize the header, about section, technologies, projects, activity stats, and social links.
-- Switch between light and dark themes and customize colors and visual styles.
-- Preview the generated profile README live.
-- Download the result as a ZIP archive.
-- Install the generated files directly to GitHub.
+- Load GitHub profiles by username.
+- Customize profile headers, about sections, technologies, projects, activity stats, and social links.
+- Switch between light and dark themes.
+- Customize colors and visual styles.
+- Preview generated README files in real time.
+- Download generated files as a ZIP archive.
+- Install generated files directly to GitHub.
 
-## Run locally
+## Getting Started
 
-Make sure [Node.js](https://nodejs.org/) and npm are installed. Then run:
+### Prerequisites
+
+- [Node.js](https://nodejs.org/)
+- npm
+
+### Installation
+
+Clone the repository and install dependencies:
 
 ```bash
 npm install
+```
+
+Start the development server:
+
+```bash
 npm run dev
 ```
 
-Open the local URL shown in the terminal (the Vite development server uses port `5230` in this project).
+Open the local URL displayed in your terminal. The Vite development server uses port `5230` in this project.
 
-## Build for production
+## Build for Production
 
 ```bash
 npm run build
 ```
 
-The production build is generated in the `dist/` folder.
+The production build will be generated in the `dist/` directory.
 
 ## Language
 
-The application interface and project documentation are English-only.
+The application interface and documentation are currently available in English.
 
-## Credits and license
+## Credits & License
 
-The original project was created by [metawka](https://github.com/metawka): [Expressive Profile](https://github.com/metawka/expressive-profile).
+Originally based on [Expressive Profile](https://github.com/metawka/expressive-profile) by **[metawka](https://github.com/metawka)**.
 
-This modified project retains the original copyright notice and **MIT License** terms. See [LICENSE](./LICENSE) for the full license.
+This project retains the original MIT License and copyright notices. All original work remains credited to its respective author.
 
-## Note
-
-Some GitHub integrations, including the authentication service and workflow action, still rely on services and code from the original project. Rebranding this interface does not transfer ownership of those services.
+Additional modifications and customizations are part of **Adel Expressive Profile**.
